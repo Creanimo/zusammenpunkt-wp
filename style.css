@@ -1,0 +1,47 @@
+@charset "UTF-8";
+/*
+Theme Name:     Zusammenpunkt
+Theme URI:      n/a
+Template:       kadence
+Author:         Ferdinand Engländer
+Author URI:     n/a
+Description:    Theme in the branding of zusammenpunkt.de
+Version:        1.0
+License:        GNU General Public License v3.0 (or later)
+License URI:    https://www.gnu.org/licenses/gpl-3.0.html
+*/
+body,
+.content-bg,
+body.content-style-unboxed .site,
+.site-header,
+#masthead {
+  background-color: #fffdbb;
+}
+
+body, p {
+  color: #45165e;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #8921c2;
+}
+
+.page-template-blank #amelia-container {
+  width: 100%;
+  max-width: 100% !important;
+}
+.page-template-blank .wp-block-separator {
+  display: none;
+}
+.page-template-blank .wp-block-post-content > p,
+.page-template-blank .kt-inside-inner-col > p {
+  margin: 0;
+}
+
+.amelia-v2-booking > #amelia-container {
+  background-color: #fffdbb !important;
+  padding: 0 !important;
+  border: none !important;
+}
+
+/*# sourceMappingURL=style.css.map */
